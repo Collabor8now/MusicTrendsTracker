@@ -81,42 +81,42 @@
 
 <script>
 const DATA = {
-  chartDate: "2026-11-13", // the date the source prints on the charts, not the day of the refresh
-  newsAsOf: "2026-11-16", // the day of the refresh
+  chartDate: "2026-12-21", // the date the source prints on the charts, not the day of the refresh
+  newsAsOf: "2026-12-23", // the day of the refresh
   artistsAsOf: "2026-12-23", // the day the artist stats were last actually read
   global: [
-    {pos:1, prev:1, artist:"KAROL G ft. Judeline, rusowsky", title:"BbY WOW", days:94, id:"3h5T5JypYU7huFiVYhv1dr"},
-    {pos:2, prev:2, artist:"Ashe", title:"Stop The Wedding!", days:67, id:"7MOO89Qv9AV7VZkt5mcqA8"},
-    {pos:3, prev:3, artist:"Tate McRae", title:"Housewife", days:29, id:"2sFepQNyl1WjpROruP8bJ0"},
-    {pos:4, prev:5, artist:"ADÉLA", title:"Nicole Kidman", days:71, id:"70cHKK8bHAfJrOGVnfRG9J"},
-    {pos:5, prev:4, artist:"Olivia Rodrigo", title:"the cure", days:176, id:"55pBIZO1cqoldeqpp5WR7H"},
-    {pos:6, prev:6, artist:"ADÉLA", title:"Ain't In LA", days:108, id:"6U9VpmP3dEinuezxCJ2Zg9"},
-    {pos:7, prev:7, artist:"Jamie Miller", title:"Babydoll", days:41, id:"1o9mAOmNm3wT2NdyGV1Ard"},
-    {pos:8, prev:9, artist:"Malcolm Todd", title:"Earrings", days:229, id:"0eAuGrXyGFYwur9ARUe7LJ"},
-    {pos:9, prev:8, artist:"sombr", title:"back to friends", days:606, id:"7qjZnBKE73H4Oxkopwulqe"},
-    {pos:10, prev:12, artist:"Justin Bieber ft. Nicki Minaj", title:"Beauty And A Beat", days:260, id:"6QFCMUUq1T2Vf5sFUXcuQ7"}
+    {pos:1, prev:1, artist:"Wham!", title:"Last Christmas", days:614, id:"2FRnf9qhLbvw8fu4IBXx78"},
+    {pos:2, prev:2, artist:"Mariah Carey", title:"All I Want for Christmas Is You", days:673, id:"0bYg9bo50gSsH3LtXe2SQn"},
+    {pos:3, prev:3, artist:"Brenda Lee", title:"Rockin' Around The Christmas Tree", days:462, id:"2EjXfH91m7f8HiJN1yQg97"},
+    {pos:4, prev:4, artist:"Bobby Helms", title:"Jingle Bell Rock", days:467, id:"7vQbuQcyTflfCIOu3Uzzya"},
+    {pos:5, prev:5, artist:"Sia", title:"Snowman", days:380, id:"7uoFMmxln0GPXQ0AcCBXRq"},
+    {pos:6, prev:6, artist:"Ariana Grande", title:"Santa Tell Me", days:537, id:"0lizgQ7Qw35od7CYaoMBZb"},
+    {pos:7, prev:7, artist:"Kelly Clarkson", title:"Underneath the Tree", days:356, id:"3nAp4IvdMPPWEH9uuXFFV5"},
+    {pos:8, prev:9, artist:"Andy Williams", title:"It's the Most Wonderful Time of the Year", days:450, id:"1IcR6RlgvDczfvoWJSSY2A"},
+    {pos:9, prev:8, artist:"José Feliciano", title:"Feliz Navidad", days:368, id:"3qCeq0rWK67SoBDgFd2sId"},
+    {pos:10, prev:10, artist:"Dean Martin", title:"Let It Snow! Let It Snow! Let It Snow!", days:330, id:"2uFaJJtFpPDc5Pa95XzTvg"}
   ],
   indiaTop: [
-    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:60, id:"0tW2gwaRzFQQrgr2UCO56G"},
-    {pos:2, prev:2, artist:"Banjaare ft. Roni", title:"Barsaat", days:107, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
-    {pos:3, prev:4, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From OM Chapter 1: Udhiram - The Blood Wood)", days:25, id:"2ch1SJBrQ4Q4j6kGDJfbPz"},
-    {pos:4, prev:3, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:446, id:"1bMkimTb47umgNP6xCi4A1"},
-    {pos:5, prev:5, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:15, id:"3ZhV3K4tmdYofyLKPS5KqF"},
-    {pos:6, prev:6, artist:"Navjot Ahuja", title:"Khat", days:302, id:"3gixnmepHSsyAuho34rprN"},
-    {pos:7, prev:7, artist:"Banjaare", title:"Bairan", days:261, id:"0RsH8g8DxdYZgdGcod5I36"},
-    {pos:8, prev:8, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji", title:"Radhimaa", days:82, id:"6jJHYbJReFfR2ieGzRP5bq"},
-    {pos:9, prev:9, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:50, id:"5vTJrmnmJMAvFjrUpUWxyy"},
-    {pos:10, prev:11, artist:"Siri Xander ft. Arra Aria Khayal", title:"Pesamale", days:88, id:"2lo95sXI2RkrXLOYTXpZwe"},
-    {pos:11, prev:10, artist:"Shashwat Sachdev ft. Arijit Singh", title:"Gehra Hua", days:342, id:"5MCbGWnNLLjoHpbDO3BOgi"},
-    {pos:12, prev:12, artist:"Satinder Sartaaj", title:"Guzarish", days:32, id:"45Gi7lLR8VI4hFyPeJpxH3"},
-    {pos:13, prev:14, artist:"Saurav Srisan ft. Tanisha Gnanavel", title:"Rathinamo (Female Version)", days:60, id:"5DM9FesTYD1piLenjk4WBL"},
-    {pos:14, prev:13, artist:"ARJN, KDS, FIFTY4 ft. Shreya Ghoshal", title:"KALYANI (Remix)", days:134, id:"2y8mkajKikV5S1PRCMQ5WL"},
-    {pos:15, prev:15, artist:"Atif Aslam ft. Shreya Ghoshal", title:"Tere Liye", days:569, id:"0xlWd9o8yjKpJ02WJy79kZ"},
-    {pos:16, prev:16, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:205, id:"0wHYuCTWPntEgWiUVED4wB"},
-    {pos:17, prev:23, artist:"Gajendra Verma", title:"Mann Mera", days:1574, id:"3yV2c3cYhkAwSsxAq6nRiv"},
-    {pos:18, prev:19, artist:"Anand Bhaskar ft. Romy, Shreya Ghoshal", title:"Vaaroon Forever", days:73, id:"3dcSec3fFteTR6QlQ194aI"},
-    {pos:19, prev:18, artist:"Anuv Jain", title:"Jo Tum Mere Ho", days:826, id:"0eCajpR75pDW0r64U6hP2x"},
-    {pos:20, prev:17, artist:"Jawad Ahmad ft. Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1872, id:"0rk2X5TAhraBC5aCIXK2Rq"}
+    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:98, id:"0tW2gwaRzFQQrgr2UCO56G"},
+    {pos:2, prev:3, artist:"Paal Dabba", title:"Aeroplane", days:28, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
+    {pos:3, prev:2, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:53, id:"3ZhV3K4tmdYofyLKPS5KqF"},
+    {pos:4, prev:5, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From O.M: Operation Mole)", days:28, id:"0cTtcAijZMezfKNEAM2Wr6"},
+    {pos:5, prev:4, artist:"Banjaare ft. Roni", title:"Barsaat", days:145, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
+    {pos:6, prev:6, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:484, id:"1bMkimTb47umgNP6xCi4A1"},
+    {pos:7, prev:7, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:380, id:"5MCbGWnNLLjoHpbDO3BOgi"},
+    {pos:8, prev:10, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:88, id:"5vTJrmnmJMAvFjrUpUWxyy"},
+    {pos:9, prev:8, artist:"ARJN, KDS, FIFTY4 ft. Shreya Ghoshal", title:"KALYANI (Remix)", days:172, id:"2y8mkajKikV5S1PRCMQ5WL"},
+    {pos:10, prev:9, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From O.M: Operation Mole)", days:28, id:"2eYuxYcxVcKcVIJFNfbfgU"},
+    {pos:11, prev:11, artist:"Navjot Ahuja", title:"Khat", days:340, id:"3gixnmepHSsyAuho34rprN"},
+    {pos:12, prev:15, artist:"Mithoon ft. Arijit Singh, Sunidhi Chauhan", title:"Darkhaast", days:388, id:"1awtp7rf6ajhGY9BgzCHeZ"},
+    {pos:13, prev:13, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1910, id:"0rk2X5TAhraBC5aCIXK2Rq"},
+    {pos:14, prev:14, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:23, id:"2JRQKYef8GeElIqRgxUhQQ"},
+    {pos:15, prev:12, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:120, id:"6jJHYbJReFfR2ieGzRP5bq"},
+    {pos:16, prev:19, artist:"Vishal Mishra ft. Hansika Pareek, Raj Shekhar", title:"Tum Ho Toh (From Saiyaara)", days:521, id:"6G8vN5EUtcDxOXOXadF6kp"},
+    {pos:17, prev:16, artist:"Banjaare", title:"Bairan", days:299, id:"0RsH8g8DxdYZgdGcod5I36"},
+    {pos:18, prev:20, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:243, id:"0wHYuCTWPntEgWiUVED4wB"},
+    {pos:19, prev:18, artist:"Saurav Srisan ft. Tanisha Gnanavel", title:"Rathinamo (Female Version)", days:98, id:"5DM9FesTYD1piLenjk4WBL"},
+    {pos:20, prev:22, artist:"Atif Aslam ft. Shreya Ghoshal", title:"Tere Liye", days:607, id:"0xlWd9o8yjKpJ02WJy79kZ"}
   ],
   indiaOfficialCharts: [
     {name:"Top 50 - India", desc:"Spotify's official algorithmic top songs chart for India, updated daily", url:"https://open.spotify.com/playlist/37i9dQZEVXbLZ52XmnySJg"},
@@ -131,39 +131,25 @@ const DATA = {
   ],
   news: [
     {
-      date: "Nov 13, 2026",
-      title: "Saazkaar win first prize at the World Nomad Games in Kyrgyzstan",
+      date: "Dec 19, 2026",
+      title: "The Chainsmokers bring out Jonita Gandhi as Sunburn 2026 opens in Mumbai",
+      source: "Free Press Journal",
+      url: "https://www.freepressjournal.in/lifestyle/we-missed-you-mumbai-the-chainsmokers-return-to-india-at-sunburn-2026-bring-jonita-gandhi-for-a-desi-crossover-watch",
+      summary: "The two-day, five-stage festival opened on Dec 18 at Mahalaxmi Racecourse with Jason Derulo and The Chainsmokers on the main stage. DJ Snake and Sebastian Ingrosso were billed to headline day two."
+    },
+    {
+      date: "Dec 17, 2026",
+      title: "Anoushka Shankar, Asha Puthli and De La Soul to join Gorillaz on their first India tour",
       source: "Rolling Stone India",
-      url: "https://rollingstoneindia.com/saazkaar-world-nomad-games-kyrgyzstan/",
-      summary: "The sarod, flute and percussion trio took top honours in the Instrumental Group category at World Nomad Games 2026, making them the only Indian participants to win a first prize in any category at this edition."
+      url: "https://rollingstoneindia.com/gorillaz-india-tour-lineup-anoushka-shankar-asha-puthli-de-la-soul/",
+      summary: "Gorillaz play Bengaluru on Jan 23, Mumbai on Jan 27 and Guwahati on Jan 31 in support of 'The Mountain'. Sarod duo Amaan and Ayaan Ali Bangash and pop singer Zanai Bhosle join them in Mumbai."
     },
     {
-      date: "Nov 12, 2026",
-      title: "Saregama to shift focus from artist-led concerts to its own live music IPs",
-      source: "Music Ally",
-      url: "https://musically.com/2026/11/12/saregama-to-shift-focus-from-artist-led-concerts-to-its-own-live-music-ips/",
-      summary: "After events revenue doubled year on year in the July-September quarter, Saregama says it will lean less on artist-based concerts and more on live formats it owns; it backed Ilaiyaraaja's US tour but passed on bankrolling the India leg of Diljit Dosanjh's Aura tour."
-    },
-    {
-      date: "Nov 12, 2026",
-      title: "AI-powered label PaRa Music says it has spotted the next big Indian regional sub-genre",
-      source: "Music Ally",
-      url: "https://musically.com/2026/11/12/ai-powered-label-para-music-says-its-identified-the-next-big-indian-regional-music-sub-genre/",
-      summary: "Six months after launching, PaRa Music reports its analytics flagged 'gavthi', a rural Maharashtra sub-genre, as outperforming mainstream Marathi pop, and it has since released tracks pairing composer RK King with vocalist Kiran Vartha."
-    },
-    {
-      date: "Nov 12, 2026",
-      title: "How Alan Walker became India's most-loved EDM act of the past decade",
-      source: "Music Ally",
-      url: "https://musically.com/2026/11/12/how-alan-walker-has-remained-indias-most-loved-edm-act-for-over-a-decade/",
-      summary: "Walker returns for a six-city India run in March 2027, from Hyderabad on Mar 19 to Delhi-NCR on Mar 28 and produced by District by Zomato, his fourth multi-city tour here since 2020 and the most of any international act this decade."
-    },
-    {
-      date: "Nov 10, 2026",
-      title: "Reality check: how India's new music reality shows are shifting the spotlight",
-      source: "Rolling Stone India",
-      url: "https://rollingstoneindia.com/indian-pop-rap-reality-shows-legacy-hustle-i-popstar/",
-      summary: "Newer hip-hop formats such as 'Legacy' (led by KR$NA and Raftaar) and 'Kerala Underground' are moving away from contestant sob stories and toward showcasing independent pop, rap and regional scenes."
+      date: "Dec 17, 2026",
+      title: "Music labels ask a Delhi court to overturn OpenAI's win on AI training",
+      source: "Reuters via The Star",
+      url: "https://www.thestar.com.my/tech/tech-news/2026/12/17/music-labels-seek-to-overturn-openai039s-landmark-court-win-in-india",
+      summary: "Sony, Warner, Universal and T-Series argue that a for-profit company training AI on copyrighted work is not the private use Indian law allows. They warn of lost licensing income; the case is due to be heard in March."
     }
   ],
   artists: [
@@ -184,7 +170,10 @@ const DATA = {
         {name:"rich girl energy", url:"https://open.spotify.com/playlist/1REAkBLgJibd5wRt8ivYMR"},
         {name:"2010s nostalgia", url:"https://open.spotify.com/playlist/1Vq76AQBCbAgbJvcskBxbO"}
       ],
-      news: []
+      news: [
+        {date:"Dec 17, 2026", source:"Obscure Sound", title:"Malvika – 'December, Baby'", url:"https://www.obscuresound.com/2026/12/malvika-december-baby/", summary:"A positive review of the debut album's mix of funk, R&B and pop, picking out 'Ear Candy', 'Off Record' and 'Try On'."},
+        {date:"Dec 16, 2026", source:"The Indian Bulletin", title:"Malvika releases her album December, Baby on her birthday", url:"https://theindianbulletin.com/malvika-releases-her-album-december-baby-on-her-birthday/", summary:"The ten-track independent debut came out on Dec 10, with 'Spice Mix' as its focus track."}
+      ]
     },
     {
       name: "Shalmali Kholgade",
@@ -205,7 +194,9 @@ const DATA = {
         {name:"Shalmali's Running Playlist (her own)", url:"https://open.spotify.com/playlist/3PK7dpRezdX3eiYJMr4iVo"},
         {name:"Groovy Chill Tunes (her own)", url:"https://open.spotify.com/playlist/0bDbN0qK27Yv9AXg7xYZZ7"}
       ],
-      news: []
+      news: [
+        {date:"Dec 18, 2026", source:"Times of India via KioskNews", title:"Singer Shalmali Kholgade rejects censorship rules on Indian song lyrics", url:"https://kiosknews.app/article/44deadcccfc15277", summary:"She objects to limits on what singers can say in lyrics, and says independent music is now a bigger focus alongside her film playback work."}
+      ]
     },
     {
       name: "Abhijit Vaghani",
@@ -408,7 +399,7 @@ function render() {
   else if (activeTab === 'artists') content.innerHTML = renderArtists();
   else content.innerHTML = renderNews();
 
-  document.getElementById('lastUpdated').textContent = 'Charts from ' + fmtDate(DATA.chartDate) + ' | News checked ' + fmtDate(DATA.newsAsOf);
+  document.getElementById('lastUpdated').textContent = 'Updated ' + fmtDate(DATA.newsAsOf) + ' | Latest charts: ' + fmtDate(DATA.chartDate);
   document.getElementById('staleWarning').innerHTML = renderStaleWarning();
 }
 
