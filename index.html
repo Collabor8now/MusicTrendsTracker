@@ -82,8 +82,8 @@
 <script>
 const DATA = {
   chartDate: "2026-12-22", // the date the source prints on the charts, not the day of the refresh
-  newsAsOf: "2026-12-24", // the day of the refresh
-  artistsAsOf: "2026-12-23", // the day the artist stats were last actually read
+  newsAsOf: "2026-12-25", // the day of the refresh
+  artistsAsOf: "2026-12-25", // the day the artist stats were last actually read
   global: [
     {pos:1, prev:1, artist:"Wham!", title:"Last Christmas", days:615, id:"2FRnf9qhLbvw8fu4IBXx78"},
     {pos:2, prev:2, artist:"Mariah Carey", title:"All I Want for Christmas Is You", days:674, id:"0bYg9bo50gSsH3LtXe2SQn"},
@@ -131,11 +131,11 @@ const DATA = {
   ],
   news: [
     {
-      date: "Dec 21, 2026",
-      title: "Shah Rukh Khan's King races past Rs 30 crore in advance bookings ahead of Dec 24 release",
-      source: "Business Today",
-      url: "https://www.businesstoday.in/trending/box-office/story/king-advance-booking-srks-film-races-towards-rs30-crore-eyes-jawan-pathaan-biz-574611-2026-12-21",
-      summary: "Advance ticket sales for King, which opens nationwide today and features the Arijit Singh/Ed Sheeran/Madhubanti Bagchi song 'Tu Mil Jaaye', put it on pace with Shah Rukh Khan's Jawan and Pathaan before a single show has played."
+      date: "Dec 24, 2026",
+      title: "Shah Rukh Khan's King opens strong at the box office, eyeing a record Christmas Day 1",
+      source: "Business Standard",
+      url: "https://www.business-standard.com/entertainment/king-box-office-collection-day-1-shah-rukh-khan-s-film-began-decent-in-opening-day-nc-126122400757_1.html",
+      summary: "King crossed Rs 10 crore net in India before noon on its Dec 24 release, outpacing recent openers like Dhurandhar and Chhaava, with trade estimates putting its full day-one net around Rs 50-55 crore. The soundtrack is led by the Arijit Singh/Ed Sheeran/Madhubanti Bagchi single 'Tu Mil Jaaye.'"
     },
     {
       date: "Dec 19, 2026",
@@ -143,33 +143,17 @@ const DATA = {
       source: "Free Press Journal",
       url: "https://freepressjournal.in/lifestyle/karan-aujla-joins-dj-snake-at-mumbais-sunburn-festival-duo-perform-punjabi-hit-ashke",
       summary: "On the festival's second night at Mahalaxmi Racecourse, Karan Aujla joined DJ Snake for their hit 'Ashke'. Day one had already seen The Chainsmokers bring out Jonita Gandhi and Jason Derulo perform with Nora Fatehi."
-    },
-    {
-      date: "Dec 17, 2026",
-      title: "Anoushka Shankar, Asha Puthli and De La Soul to join Gorillaz on their first India tour",
-      source: "Rolling Stone India",
-      url: "https://rollingstoneindia.com/gorillaz-india-tour-lineup-anoushka-shankar-asha-puthli-de-la-soul/",
-      summary: "Gorillaz play Bengaluru on Jan 23, Mumbai on Jan 27 and Guwahati on Jan 31 in support of 'The Mountain'. Sarod duo Amaan and Ayaan Ali Bangash and pop singer Zanai Bhosle join them in Mumbai."
-    },
-    {
-      date: "Dec 17, 2026",
-      title: "Music labels ask a Delhi court to overturn OpenAI's win on AI training",
-      source: "Reuters via The Star",
-      url: "https://www.thestar.com.my/tech/tech-news/2026/12/17/music-labels-seek-to-overturn-openai039s-landmark-court-win-in-india",
-      summary: "Sony, Warner, Universal and T-Series argue that a for-profit company training AI on copyrighted work is not the private use Indian law allows. They warn of lost licensing income; the case is due to be heard in March."
     }
   ],
   artists: [
     {
       name: "Malvika",
       spotifyId: "0amamV04S1qWI3XHMh9qpl",
-      listeners: "16.6K",
+      listeners: "17.2K",
       latestRelease: "December, Baby (Album, Dec 10, 2026)",
-      topTrack: "Off Record (15.7K streams as of Dec 23, 2026)",
+      topTrack: "ICONIC (105.9K streams as of Dec 25, 2026)",
       upcoming: null,
       playlists: [
-        {name:"Naya Indiestan", url:"https://open.spotify.com/playlist/37i9dQZF1DX8j8N3CkBtqv"},
-        {name:"EQUAL India", url:"https://open.spotify.com/playlist/37i9dQZF1DX5KJJSIYaNvs"},
         {name:"emotional pop for the quiet girls", url:"https://open.spotify.com/playlist/1BzBTbjWdwI6HSr0gzh0DJ"},
         {name:"sensitive gangsta music", url:"https://open.spotify.com/playlist/6JeujxS8D6TzIqmqZdZ5fW"},
         {name:"brown girls who feel", url:"https://open.spotify.com/playlist/5qWLekgjFkBrhz913GEbIe"},
@@ -182,50 +166,40 @@ const DATA = {
     {
       name: "Shalmali Kholgade",
       spotifyId: "6uskWv5K2FA0YOAYr7JOUz",
-      listeners: "9.7M",
+      listeners: "9.8M",
       latestRelease: "Hold (Single, Nov 13, 2026)",
-      topTrack: "Lat Lag Gayee (213.3M streams as of Dec 23, 2026)",
+      topTrack: "Lat Lag Gayee (214.2M streams as of Dec 25, 2026)",
       upcoming: null,
       playlists: [
-        {name:"This Is Shalmali Kholgade", url:"https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PGCJ2"},
-        {name:"New Music Friday India", url:"https://open.spotify.com/playlist/37i9dQZF1DX4ghkRUdIogy"},
-        {name:"Happy Vibes", url:"https://open.spotify.com/playlist/37i9dQZF1DWTwbZHrJRIgD"},
-        {name:"All Out 10s Hindi", url:"https://open.spotify.com/playlist/37i9dQZF1DWVDvBpGQbzXj"},
-        {name:"Bollywood Sundowner", url:"https://open.spotify.com/playlist/37i9dQZF1DWWfZHTa5oacf"},
-        {name:"Filmy Hangover", url:"https://open.spotify.com/playlist/37i9dQZF1DWWiO1wG95aPP"},
-        {name:"Sangeet Night", url:"https://open.spotify.com/playlist/37i9dQZF1DX2ktNbDFDPWZ"},
         {name:"Shalmalindie (her own playlist)", url:"https://open.spotify.com/playlist/7BvoCzsnseJ2nplakzovoR"},
         {name:"Shalmali's Running Playlist (her own)", url:"https://open.spotify.com/playlist/3PK7dpRezdX3eiYJMr4iVo"},
-        {name:"Groovy Chill Tunes (her own)", url:"https://open.spotify.com/playlist/0bDbN0qK27Yv9AXg7xYZZ7"}
+        {name:"Groovy Chill Tunes (her own)", url:"https://open.spotify.com/playlist/0bDbN0qK27Yv9AXg7xYZZ7"},
+        {name:"This Is Shalmali Kholgade", url:"https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PGCJ2"},
+        {name:"Holi Party", url:"https://open.spotify.com/playlist/37i9dQZF1DWVoTxNXfb9hu"},
+        {name:"Best of EQUAL 2026", url:"https://open.spotify.com/playlist/37i9dQZF1DWU8quswnFt3c"}
       ],
       news: []
     },
     {
       name: "Abhijit Vaghani",
       spotifyId: "70voqWnL1gpuxodufMgBt4",
-      listeners: "6.4M",
+      listeners: "6.6M",
       latestRelease: "Duniyaa Remix (Single, Jul 31, 2026)",
-      topTrack: "Duniyaa, From Luka Chuppi (462.6M streams as of Dec 23, 2026)",
+      topTrack: "Duniyaa, From Luka Chuppi (464.1M streams as of Dec 25, 2026)",
       upcoming: null,
       playlists: [
+        {name:"AV list (his own playlist)", url:"https://open.spotify.com/playlist/6qyB0mhNxQLpo2E9cTUhZH"},
         {name:"This Is Abhijit Vaghani", url:"https://open.spotify.com/playlist/37i9dQZF1DZ06evO48Yfnm"},
-        {name:"1 AM Feels Hindi", url:"https://open.spotify.com/playlist/37i9dQZF1DWX3SoTqhs2rq"},
-        {name:"#GRWM Hindi", url:"https://open.spotify.com/playlist/37i9dQZF1DWYVnIg1FI2en"},
-        {name:"Happy Vibes", url:"https://open.spotify.com/playlist/37i9dQZF1DWTwbZHrJRIgD"},
-        {name:"I-Pop Icons", url:"https://open.spotify.com/playlist/37i9dQZF1DWXkMnNwaapIj"},
-        {name:"Sangeet Night", url:"https://open.spotify.com/playlist/37i9dQZF1DX2ktNbDFDPWZ"},
-        {name:"Filmy Covers", url:"https://open.spotify.com/playlist/37i9dQZF1DX8IWBJcgQt4I"},
-        {name:"Desi Pop", url:"https://open.spotify.com/playlist/37i9dQZF1DX2nX8HgBDmgL"},
-        {name:"AV list (his own playlist)", url:"https://open.spotify.com/playlist/6qyB0mhNxQLpo2E9cTUhZH"}
+        {name:"Desi Pop", url:"https://open.spotify.com/playlist/37i9dQZF1DX2nX8HgBDmgL"}
       ],
       news: []
     },
     {
       name: "Manasi Ghosh",
       spotifyId: "1IFeFnEdb38sSk5CY4iRFU",
-      listeners: "3.7K",
-      latestRelease: "Rehne Do (Single, Dec 11, 2026)",
-      topTrack: "Apno Ka Jahaan (76.4K streams as of Dec 23, 2026)",
+      listeners: "3.9K",
+      latestRelease: "Alga Pirit (Single, Dec 12, 2026)",
+      topTrack: "Apno Ka Jahaan (76.4K streams as of Dec 25, 2026)",
       upcoming: null,
       playlists: [],
       news: []
@@ -233,9 +207,9 @@ const DATA = {
     {
       name: "Bombay Bandook",
       spotifyId: "3VkYRrfqoEIhBfcHTvdYGs",
-      listeners: "45.7K",
+      listeners: "45.3K",
       latestRelease: "Des (Single, Nov 28, 2025)",
-      topTrack: "Yaman (666.3K streams as of Dec 23, 2026)",
+      topTrack: "Tilak (2.1M streams as of Dec 25, 2026)",
       upcoming: null,
       playlists: [],
       news: []
