@@ -81,42 +81,42 @@
 
 <script>
 const DATA = {
-  chartDate: "2026-12-25", // the date the source prints on the charts, not the day of the refresh
-  newsAsOf: "2026-12-27", // the day of the refresh
-  artistsAsOf: "2026-12-26", // the day the artist stats were last actually read
+  chartDate: "2026-12-26", // the date the source prints on the charts, not the day of the refresh
+  newsAsOf: "2026-12-28", // the day of the refresh
+  artistsAsOf: "2026-12-28", // the day the artist stats were last actually read
   global: [
-    {pos:1, prev:1, artist:"Wham!", title:"Last Christmas", days:618, id:"2FRnf9qhLbvw8fu4IBXx78"},
-    {pos:2, prev:2, artist:"Mariah Carey", title:"All I Want for Christmas Is You", days:677, id:"0bYg9bo50gSsH3LtXe2SQn"},
-    {pos:3, prev:3, artist:"Brenda Lee", title:"Rockin' Around The Christmas Tree", days:466, id:"2EjXfH91m7f8HiJN1yQg97"},
-    {pos:4, prev:4, artist:"Bobby Helms", title:"Jingle Bell Rock", days:471, id:"7vQbuQcyTflfCIOu3Uzzya"},
-    {pos:5, prev:7, artist:"Andy Williams", title:"It's the Most Wonderful Time of the Year", days:454, id:"1IcR6RlgvDczfvoWJSSY2A"},
-    {pos:6, prev:8, artist:"José Feliciano", title:"Feliz Navidad", days:372, id:"3qCeq0rWK67SoBDgFd2sId"},
-    {pos:7, prev:6, artist:"Kelly Clarkson", title:"Underneath the Tree", days:360, id:"3nAp4IvdMPPWEH9uuXFFV5"},
-    {pos:8, prev:5, artist:"Ariana Grande", title:"Santa Tell Me", days:541, id:"0lizgQ7Qw35od7CYaoMBZb"},
-    {pos:9, prev:12, artist:"The Ronettes", title:"Sleigh Ride", days:319, id:"7fUYUcWy853HS8YJn0b3Sr"},
-    {pos:10, prev:9, artist:"Sia", title:"Snowman", days:384, id:"7uoFMmxln0GPXQ0AcCBXRq"}
+    {pos:1, prev:1, artist:"Wham!", title:"Last Christmas", days:619, id:"2FRnf9qhLbvw8fu4IBXx78"},
+    {pos:2, prev:2, artist:"Mariah Carey", title:"All I Want for Christmas Is You", days:678, id:"0bYg9bo50gSsH3LtXe2SQn"},
+    {pos:3, prev:3, artist:"Brenda Lee", title:"Rockin' Around The Christmas Tree", days:467, id:"2EjXfH91m7f8HiJN1yQg97"},
+    {pos:4, prev:10, artist:"Sia", title:"Snowman", days:385, id:"7uoFMmxln0GPXQ0AcCBXRq"},
+    {pos:5, prev:4, artist:"Bobby Helms", title:"Jingle Bell Rock", days:472, id:"7vQbuQcyTflfCIOu3Uzzya"},
+    {pos:6, prev:8, artist:"Ariana Grande", title:"Santa Tell Me", days:542, id:"0lizgQ7Qw35od7CYaoMBZb"},
+    {pos:7, prev:7, artist:"Kelly Clarkson", title:"Underneath the Tree", days:361, id:"3nAp4IvdMPPWEH9uuXFFV5"},
+    {pos:8, prev:5, artist:"Andy Williams", title:"It's the Most Wonderful Time of the Year", days:455, id:"1IcR6RlgvDczfvoWJSSY2A"},
+    {pos:9, prev:73, artist:"Ashe", title:"Stop The Wedding!", days:110, id:"7MOO89Qv9AV7VZkt5mcqA8"},
+    {pos:10, prev:6, artist:"José Feliciano", title:"Feliz Navidad", days:373, id:"3qCeq0rWK67SoBDgFd2sId"}
   ],
   indiaTop: [
-    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:102, id:"0tW2gwaRzFQQrgr2UCO56G"},
-    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:32, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
-    {pos:3, prev:5, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:57, id:"3ZhV3K4tmdYofyLKPS5KqF"},
-    {pos:4, prev:3, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From O.M: Operation Mole)", days:32, id:"0cTtcAijZMezfKNEAM2Wr6"},
-    {pos:5, prev:4, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From O.M: Operation Mole)", days:32, id:"2eYuxYcxVcKcVIJFNfbfgU"},
-    {pos:6, prev:6, artist:"Banjaare ft. Roni", title:"Barsaat", days:149, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
-    {pos:7, prev:7, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:488, id:"1bMkimTb47umgNP6xCi4A1"},
-    {pos:8, prev:8, artist:"Navjot Ahuja", title:"Khat", days:344, id:"3gixnmepHSsyAuho34rprN"},
-    {pos:9, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:384, id:"5MCbGWnNLLjoHpbDO3BOgi"},
-    {pos:10, prev:10, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:92, id:"5vTJrmnmJMAvFjrUpUWxyy"},
-    {pos:11, prev:12, artist:"ARJN, KDS, FIFTY4 ft. Shreya Ghoshal", title:"KALYANI (Remix)", days:176, id:"2y8mkajKikV5S1PRCMQ5WL"},
-    {pos:12, prev:11, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:124, id:"6jJHYbJReFfR2ieGzRP5bq"},
-    {pos:13, prev:13, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:27, id:"2JRQKYef8GeElIqRgxUhQQ"},
-    {pos:14, prev:14, artist:"Sachin Gupta ft. Atif Aslam, Shreya Ghoshal, Sameer Anjaan", title:"Tere Liye", days:4, id:"0fCQRUbk8LIQTdQYGNtGyv"},
-    {pos:15, prev:17, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:27, id:"0iAV4HUaAXBZ4U1EBNVM94"},
-    {pos:16, prev:20, artist:"Banjaare", title:"Bairan", days:303, id:"0RsH8g8DxdYZgdGcod5I36"},
-    {pos:17, prev:23, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:247, id:"0wHYuCTWPntEgWiUVED4wB"},
-    {pos:18, prev:16, artist:"Mithoon ft. Arijit Singh, Sunidhi Chauhan", title:"Darkhaast", days:392, id:"1awtp7rf6ajhGY9BgzCHeZ"},
-    {pos:19, prev:18, artist:"Sushin Shyam ft. Gana Bala, Rajpriyan", title:"Aeroplane", days:50, id:"0kST7wDpOzoTIn0QvlW94l"},
-    {pos:20, prev:22, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1914, id:"0rk2X5TAhraBC5aCIXK2Rq"}
+    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:103, id:"0tW2gwaRzFQQrgr2UCO56G"},
+    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:33, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
+    {pos:3, prev:4, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From \"O.M: Operation Mole\")", days:33, id:"0cTtcAijZMezfKNEAM2Wr6"},
+    {pos:4, prev:3, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:58, id:"3ZhV3K4tmdYofyLKPS5KqF"},
+    {pos:5, prev:5, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From \"O.M: Operation Mole\")", days:33, id:"2eYuxYcxVcKcVIJFNfbfgU"},
+    {pos:6, prev:7, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:489, id:"1bMkimTb47umgNP6xCi4A1"},
+    {pos:7, prev:6, artist:"Banjaare ft. Roni", title:"Barsaat", days:150, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
+    {pos:8, prev:8, artist:"Navjot Ahuja", title:"Khat", days:345, id:"3gixnmepHSsyAuho34rprN"},
+    {pos:9, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:385, id:"5MCbGWnNLLjoHpbDO3BOgi"},
+    {pos:10, prev:10, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:93, id:"5vTJrmnmJMAvFjrUpUWxyy"},
+    {pos:11, prev:12, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:125, id:"6jJHYbJReFfR2ieGzRP5bq"},
+    {pos:12, prev:11, artist:"ARJN ft. KDS, FIFTY4, Shreya Ghoshal", title:"KALYANI (Remix)", days:177, id:"2y8mkajKikV5S1PRCMQ5WL"},
+    {pos:13, prev:13, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:28, id:"2JRQKYef8GeElIqRgxUhQQ"},
+    {pos:14, prev:14, artist:"Sachin Gupta ft. Atif Aslam, Shreya Ghoshal, Sameer Anjaan", title:"Tere Liye", days:5, id:"0fCQRUbk8LIQTdQYGNtGyv"},
+    {pos:15, prev:15, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:28, id:"0iAV4HUaAXBZ4U1EBNVM94"},
+    {pos:16, prev:17, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:248, id:"0wHYuCTWPntEgWiUVED4wB"},
+    {pos:17, prev:16, artist:"Banjaare", title:"Bairan", days:304, id:"0RsH8g8DxdYZgdGcod5I36"},
+    {pos:18, prev:20, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1915, id:"0rk2X5TAhraBC5aCIXK2Rq"},
+    {pos:19, prev:18, artist:"Mithoon ft. Arijit Singh, Sunidhi Chauhan", title:"Darkhaast", days:393, id:"1awtp7rf6ajhGY9BgzCHeZ"},
+    {pos:20, prev:23, artist:"Siri Xander ft. Arra Aria Khayal", title:"Pesamale", days:131, id:"2lo95sXI2RkrXLOYTXpZwe"}
   ],
   indiaOfficialCharts: [
     {name:"Top 50 - India", desc:"Spotify's official algorithmic top songs chart for India, updated daily", url:"https://open.spotify.com/playlist/37i9dQZEVXbLZ52XmnySJg"},
@@ -132,10 +132,10 @@ const DATA = {
   news: [
     {
       date: "Dec 27, 2026",
-      title: "Shah Rukh Khan's King holds strong through its first weekend",
+      title: "Shah Rukh Khan's King keeps surging at the box office on music-driven buzz",
       source: "Bollywood Hungama / Business Standard",
       url: "https://www.bollywoodhungama.com/news/box-office-special-features/king-day-4-advance-booking-shah-rukh-khan-starrer-nears-2-lakh-sunday-tickets-collects-rs-5-80-crores/",
-      summary: "King opened Dec 24 to roughly Rs 50 crore net on day one, one of the year's biggest Bollywood openers, and advance bookings for its first Sunday topped Rs 5.8 crore on over 1.4 lakh tickets. The soundtrack's lead single 'Tu Mil Jaaye', sung by Arijit Singh and Madhubanti Bagchi with an Ed Sheeran rap verse, continues to drive much of the promotional buzz."
+      summary: "King opened Dec 24 to roughly Rs 102 crore worldwide on day one, the third Shah Rukh Khan film to cross that mark on an opening day, with its producers citing a soundtrack built on rights to 15 songs including contributions from Diljit Dosanjh and Anirudh Ravichander. Advance bookings for its first Sunday topped Rs 5.8 crore on over 1.4 lakh tickets, keeping the film's music-led promotional push front and center into its first week."
     },
     {
       date: "Dec 26, 2026",
@@ -143,15 +143,22 @@ const DATA = {
       source: "Devdiscourse / Social News XYZ",
       url: "https://www.devdiscourse.com/article/entertainment/4025244-singer-shreya-ghoshal-brings-her-the-unstoppable-tour-to-hometown-kolkata-on-dec-26",
       summary: "Ghoshal's 14-city 'Unstoppable India Tour', organized by BAE, played her home city at Aquatica Ground on Dec 26, a show expected to draw over 20,000 fans. The India leg runs into 2027, with the next confirmed date not until late February in Ahmedabad."
+    },
+    {
+      date: "Dec 25, 2026",
+      title: "Dhurandhar tracks and heartbreak anthems dominated India's Instagram Reels in 2026",
+      source: "Telangana Today / IANS",
+      url: "https://telanganatoday.com/bollywood-dhurandhar-tracks-romantic-numbers-dominate-instagram-reels-in-2026",
+      summary: "A year-end roundup found that songs from the Dhurandhar franchise, alongside Anuv Jain's 'Arz Kiya Hai' and Banjaare's 'Bairan', were among the most-used tracks on Instagram Reels in India this year for dance, romance and heartbreak posts. The report also flagged a late-year resurgence for the 2024 track 'Sheesha', which picked up a new music video this month."
     }
   ],
   artists: [
     {
       name: "Malvika",
       spotifyId: "0amamV04S1qWI3XHMh9qpl",
-      listeners: "17.2K",
+      listeners: "16.8K",
       latestRelease: "December, Baby (Album, Dec 10, 2026)",
-      topTrack: "Off Record (now the top-ranked track on her Spotify profile; per-track stream count unavailable this check)",
+      topTrack: "Off Record (16,325 streams as of Dec 28, 2026; top-ranked track on her Spotify profile)",
       upcoming: null,
       playlists: [
         {name:"emotional pop for the quiet girls", url:"https://open.spotify.com/playlist/1BzBTbjWdwI6HSr0gzh0DJ"},
@@ -166,9 +173,9 @@ const DATA = {
     {
       name: "Shalmali Kholgade",
       spotifyId: "6uskWv5K2FA0YOAYr7JOUz",
-      listeners: "9.8M",
+      listeners: "10.0M",
       latestRelease: "Hold (Single, Nov 13, 2026)",
-      topTrack: "Lat Lag Gayee (213.3M streams as of Dec 26, 2026)",
+      topTrack: "Lat Lag Gayee (210.1M streams as of Dec 28, 2026)",
       upcoming: null,
       playlists: [
         {name:"Shalmalindie (her own playlist)", url:"https://open.spotify.com/playlist/7BvoCzsnseJ2nplakzovoR"},
@@ -183,9 +190,9 @@ const DATA = {
     {
       name: "Abhijit Vaghani",
       spotifyId: "70voqWnL1gpuxodufMgBt4",
-      listeners: "6.6M",
+      listeners: "6.7M",
       latestRelease: "Duniyaa Remix (Single, Jul 31, 2026)",
-      topTrack: "Duniyaa, From Luka Chuppi (462.6M streams as of Dec 26, 2026)",
+      topTrack: "Duniyaa, From Luka Chuppi (464.6M streams as of Dec 28, 2026)",
       upcoming: null,
       playlists: [
         {name:"AV list (his own playlist)", url:"https://open.spotify.com/playlist/6qyB0mhNxQLpo2E9cTUhZH"},
@@ -197,9 +204,9 @@ const DATA = {
     {
       name: "Manasi Ghosh",
       spotifyId: "1IFeFnEdb38sSk5CY4iRFU",
-      listeners: "3.9K",
+      listeners: "4.0K",
       latestRelease: "Alga Pirit (Single, Dec 12, 2026)",
-      topTrack: "Rehne Do (now the top-ranked track on her Spotify profile; per-track stream count unavailable this check)",
+      topTrack: "Rehne Do (1,846 streams as of Dec 28, 2026; top-ranked track on her Spotify profile)",
       upcoming: null,
       playlists: [],
       news: []
@@ -207,9 +214,9 @@ const DATA = {
     {
       name: "Bombay Bandook",
       spotifyId: "3VkYRrfqoEIhBfcHTvdYGs",
-      listeners: "45.3K",
+      listeners: "45.4K",
       latestRelease: "Des (Single, Nov 28, 2025)",
-      topTrack: "Yaman (now the top-ranked track on their Spotify profile; per-track stream count unavailable this check)",
+      topTrack: "Yaman (677,049 streams as of Dec 28, 2026; top-ranked track on their Spotify profile)",
       upcoming: null,
       playlists: [],
       news: []
