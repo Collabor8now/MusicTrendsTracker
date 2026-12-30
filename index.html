@@ -81,42 +81,42 @@
 
 <script>
 const DATA = {
-  chartDate: "2026-12-27", // the date the source prints on the charts, not the day of the refresh
-  newsAsOf: "2026-12-29", // the day of the refresh
+  chartDate: "2026-12-28", // the date the source prints on the charts, not the day of the refresh
+  newsAsOf: "2026-12-30", // the day of the refresh
   artistsAsOf: "2026-12-28", // the day the artist stats were last actually read
   global: [
-    {pos:1, prev:9, artist:"Ashe", title:"Stop The Wedding!", days:111, id:"7MOO89Qv9AV7VZkt5mcqA8"},
-    {pos:2, prev:11, artist:"SIENNA SPIRO", title:"The End Of The World", days:20, id:"5TD9DWILo3k2FG7GmxyXML"},
-    {pos:3, prev:12, artist:"KAROL G ft. Judeline, rusowsky", title:"BbY WOW", days:138, id:"3h5T5JypYU7huFiVYhv1dr"},
-    {pos:4, prev:16, artist:"Olivia Rodrigo", title:"the cure", days:220, id:"55pBIZO1cqoldeqpp5WR7H"},
-    {pos:5, prev:1, artist:"Wham!", title:"Last Christmas", days:620, id:"2FRnf9qhLbvw8fu4IBXx78"},
-    {pos:6, prev:24, artist:"Tate McRae", title:"Housewife", days:73, id:"2sFepQNyl1WjpROruP8bJ0"},
-    {pos:7, prev:23, artist:"Jamie Miller", title:"Babydoll", days:85, id:"1o9mAOmNm3wT2NdyGV1Ard"},
-    {pos:8, prev:2, artist:"Mariah Carey", title:"All I Want for Christmas Is You", days:679, id:"0bYg9bo50gSsH3LtXe2SQn"},
-    {pos:9, prev:20, artist:"Justice ft. Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard", title:"Flower In A Hurricane", days:59, id:"4HCOHRCSQelz2GPX8iTamO"},
-    {pos:10, prev:25, artist:"sombr", title:"back to friends", days:650, id:"7qjZnBKE73H4Oxkopwulqe"}
+    {pos:1, prev:1, artist:"Ashe", title:"Stop The Wedding!", days:112, id:"7MOO89Qv9AV7VZkt5mcqA8"},
+    {pos:2, prev:2, artist:"SIENNA SPIRO", title:"The End Of The World", days:21, id:"5TD9DWILo3k2FG7GmxyXML"},
+    {pos:3, prev:3, artist:"KAROL G ft. Judeline, rusowsky", title:"BbY WOW", days:139, id:"3h5T5JypYU7huFiVYhv1dr"},
+    {pos:4, prev:4, artist:"Olivia Rodrigo", title:"the cure", days:221, id:"55pBIZO1cqoldeqpp5WR7H"},
+    {pos:5, prev:7, artist:"Jamie Miller", title:"Babydoll", days:86, id:"1o9mAOmNm3wT2NdyGV1Ard"},
+    {pos:6, prev:6, artist:"Tate McRae", title:"Housewife", days:74, id:"2sFepQNyl1WjpROruP8bJ0"},
+    {pos:7, prev:9, artist:"Justice ft. Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard", title:"Flower In A Hurricane", days:60, id:"4HCOHRCSQelz2GPX8iTamO"},
+    {pos:8, prev:10, artist:"sombr", title:"back to friends", days:651, id:"7qjZnBKE73H4Oxkopwulqe"},
+    {pos:9, prev:11, artist:"ADÉLA", title:"Ain't In LA", days:153, id:"6U9VpmP3dEinuezxCJ2Zg9"},
+    {pos:10, prev:14, artist:"Justin Bieber ft. Nicki Minaj", title:"Beauty And A Beat", days:305, id:"6QFCMUUq1T2Vf5sFUXcuQ7"}
   ],
   indiaTop: [
-    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:104, id:"0tW2gwaRzFQQrgr2UCO56G"},
-    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:34, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
-    {pos:3, prev:4, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:59, id:"3ZhV3K4tmdYofyLKPS5KqF"},
-    {pos:4, prev:3, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From \"O.M: Operation Mole\")", days:34, id:"0cTtcAijZMezfKNEAM2Wr6"},
-    {pos:5, prev:7, artist:"Banjaare ft. Roni", title:"Barsaat", days:151, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
-    {pos:6, prev:5, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From \"O.M: Operation Mole\")", days:34, id:"2eYuxYcxVcKcVIJFNfbfgU"},
-    {pos:7, prev:6, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:490, id:"1bMkimTb47umgNP6xCi4A1"},
-    {pos:8, prev:8, artist:"Navjot Ahuja", title:"Khat", days:346, id:"3gixnmepHSsyAuho34rprN"},
-    {pos:9, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:386, id:"5MCbGWnNLLjoHpbDO3BOgi"},
-    {pos:10, prev:10, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:94, id:"5vTJrmnmJMAvFjrUpUWxyy"},
-    {pos:11, prev:12, artist:"ARJN ft. KDS, FIFTY4, Shreya Ghoshal", title:"KALYANI (Remix)", days:178, id:"2y8mkajKikV5S1PRCMQ5WL"},
-    {pos:12, prev:11, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:126, id:"6jJHYbJReFfR2ieGzRP5bq"},
-    {pos:13, prev:13, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:29, id:"2JRQKYef8GeElIqRgxUhQQ"},
-    {pos:14, prev:14, artist:"Sachin Gupta ft. Atif Aslam, Shreya Ghoshal, Sameer Anjaan", title:"Tere Liye", days:6, id:"0fCQRUbk8LIQTdQYGNtGyv"},
-    {pos:15, prev:17, artist:"Banjaare", title:"Bairan", days:305, id:"0RsH8g8DxdYZgdGcod5I36"},
-    {pos:16, prev:15, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:29, id:"0iAV4HUaAXBZ4U1EBNVM94"},
-    {pos:17, prev:16, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:249, id:"0wHYuCTWPntEgWiUVED4wB"},
-    {pos:18, prev:18, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1916, id:"0rk2X5TAhraBC5aCIXK2Rq"},
-    {pos:19, prev:23, artist:"Vishal Mishra ft. Hansika Pareek, Raj Shekhar", title:"Tum Ho Toh (From \"Saiyaara\")", days:527, id:"6G8vN5EUtcDxOXOXadF6kp"},
-    {pos:20, prev:25, artist:"Kushagra ft. Bharath", title:"Finding Her", days:663, id:"5ThyDv6aRVU8AH4vXQNldF"}
+    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:105, id:"0tW2gwaRzFQQrgr2UCO56G"},
+    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:35, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
+    {pos:3, prev:3, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:60, id:"3ZhV3K4tmdYofyLKPS5KqF"},
+    {pos:4, prev:4, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From \"O.M: Operation Mole\")", days:35, id:"0cTtcAijZMezfKNEAM2Wr6"},
+    {pos:5, prev:7, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:491, id:"1bMkimTb47umgNP6xCi4A1"},
+    {pos:6, prev:5, artist:"Banjaare ft. Roni", title:"Barsaat", days:152, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
+    {pos:7, prev:8, artist:"Navjot Ahuja", title:"Khat", days:347, id:"3gixnmepHSsyAuho34rprN"},
+    {pos:8, prev:6, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From \"O.M: Operation Mole\")", days:35, id:"2eYuxYcxVcKcVIJFNfbfgU"},
+    {pos:9, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:387, id:"5MCbGWnNLLjoHpbDO3BOgi"},
+    {pos:10, prev:10, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:95, id:"5vTJrmnmJMAvFjrUpUWxyy"},
+    {pos:11, prev:16, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:30, id:"0iAV4HUaAXBZ4U1EBNVM94"},
+    {pos:12, prev:11, artist:"ARJN ft. KDS, FIFTY4, Shreya Ghoshal", title:"KALYANI (Remix)", days:179, id:"2y8mkajKikV5S1PRCMQ5WL"},
+    {pos:13, prev:14, artist:"Sachin Gupta ft. Atif Aslam, Shreya Ghoshal, Sameer Anjaan", title:"Tere Liye", days:7, id:"0fCQRUbk8LIQTdQYGNtGyv"},
+    {pos:14, prev:12, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:127, id:"6jJHYbJReFfR2ieGzRP5bq"},
+    {pos:15, prev:13, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:30, id:"2JRQKYef8GeElIqRgxUhQQ"},
+    {pos:16, prev:17, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:250, id:"0wHYuCTWPntEgWiUVED4wB"},
+    {pos:17, prev:15, artist:"Banjaare", title:"Bairan", days:306, id:"0RsH8g8DxdYZgdGcod5I36"},
+    {pos:18, prev:19, artist:"Vishal Mishra ft. Hansika Pareek, Raj Shekhar", title:"Tum Ho Toh (From \"Saiyaara\")", days:528, id:"6G8vN5EUtcDxOXOXadF6kp"},
+    {pos:19, prev:18, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1917, id:"0rk2X5TAhraBC5aCIXK2Rq"},
+    {pos:20, prev:25, artist:"Praagya ft. JVSTSAYIN", title:"Zeher", days:17, id:"5RllatX32881vD4af0SgUl"}
   ],
   indiaOfficialCharts: [
     {name:"Top 50 - India", desc:"Spotify's official algorithmic top songs chart for India, updated daily", url:"https://open.spotify.com/playlist/37i9dQZEVXbLZ52XmnySJg"},
