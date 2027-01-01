@@ -81,42 +81,42 @@
 
 <script>
 const DATA = {
-  chartDate: "2026-12-29", // the date the source prints on the charts, not the day of the refresh
-  newsAsOf: "2026-12-31", // the day of the refresh
-  artistsAsOf: "2026-12-28", // the day the artist stats were last actually read
+  chartDate: "2026-12-30", // the date the source prints on the charts, not the day of the refresh
+  newsAsOf: "2027-01-01", // the day of the refresh
+  artistsAsOf: "2027-01-01", // the day the artist stats were last actually read
   global: [
-    {pos:1, prev:1, artist:"Ashe", title:"Stop The Wedding!", days:113, id:"7MOO89Qv9AV7VZkt5mcqA8"},
-    {pos:2, prev:2, artist:"SIENNA SPIRO", title:"The End Of The World", days:22, id:"5TD9DWILo3k2FG7GmxyXML"},
-    {pos:3, prev:3, artist:"KAROL G ft. Judeline, rusowsky", title:"BbY WOW", days:140, id:"3h5T5JypYU7huFiVYhv1dr"},
-    {pos:4, prev:4, artist:"Olivia Rodrigo", title:"the cure", days:222, id:"55pBIZO1cqoldeqpp5WR7H"},
-    {pos:5, prev:6, artist:"Tate McRae", title:"Housewife", days:75, id:"2sFepQNyl1WjpROruP8bJ0"},
-    {pos:6, prev:7, artist:"Justice ft. Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard", title:"Flower In A Hurricane", days:61, id:"4HCOHRCSQelz2GPX8iTamO"},
-    {pos:7, prev:5, artist:"Jamie Miller", title:"Babydoll", days:87, id:"1o9mAOmNm3wT2NdyGV1Ard"},
-    {pos:8, prev:8, artist:"sombr", title:"back to friends", days:652, id:"7qjZnBKE73H4Oxkopwulqe"},
-    {pos:9, prev:9, artist:"ADÉLA", title:"Ain't In LA", days:154, id:"6U9VpmP3dEinuezxCJ2Zg9"},
-    {pos:10, prev:12, artist:"Katy Perry", title:"The One That Got Away", days:286, id:"2009X8GyWTqyxIdzAEYW6N"}
+    {pos:1, prev:1, artist:"Ashe", title:"Stop The Wedding!", days:114, id:"7MOO89Qv9AV7VZkt5mcqA8"},
+    {pos:2, prev:3, artist:"KAROL G ft. Judeline, rusowsky", title:"BbY WOW", days:141, id:"3h5T5JypYU7huFiVYhv1dr"},
+    {pos:3, prev:2, artist:"SIENNA SPIRO", title:"The End Of The World", days:23, id:"5TD9DWILo3k2FG7GmxyXML"},
+    {pos:4, prev:4, artist:"Olivia Rodrigo", title:"the cure", days:223, id:"55pBIZO1cqoldeqpp5WR7H"},
+    {pos:5, prev:5, artist:"Tate McRae", title:"Housewife", days:76, id:"2sFepQNyl1WjpROruP8bJ0"},
+    {pos:6, prev:7, artist:"Jamie Miller", title:"Babydoll", days:88, id:"1o9mAOmNm3wT2NdyGV1Ard"},
+    {pos:7, prev:6, artist:"Justice ft. Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard", title:"Flower In A Hurricane", days:62, id:"4HCOHRCSQelz2GPX8iTamO"},
+    {pos:8, prev:8, artist:"sombr", title:"back to friends", days:653, id:"7qjZnBKE73H4Oxkopwulqe"},
+    {pos:9, prev:9, artist:"ADÉLA", title:"Ain't In LA", days:155, id:"6U9VpmP3dEinuezxCJ2Zg9"},
+    {pos:10, prev:11, artist:"Justin Bieber ft. Nicki Minaj", title:"Beauty And A Beat", days:307, id:"6QFCMUUq1T2Vf5sFUXcuQ7"}
   ],
   indiaTop: [
-    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:106, id:"0tW2gwaRzFQQrgr2UCO56G"},
-    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:36, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
-    {pos:3, prev:3, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:61, id:"3ZhV3K4tmdYofyLKPS5KqF"},
-    {pos:4, prev:5, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:492, id:"1bMkimTb47umgNP6xCi4A1"},
-    {pos:5, prev:6, artist:"Banjaare ft. Roni", title:"Barsaat", days:153, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
-    {pos:6, prev:4, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From \"O.M: Operation Mole\")", days:36, id:"0cTtcAijZMezfKNEAM2Wr6"},
-    {pos:7, prev:7, artist:"Navjot Ahuja", title:"Khat", days:348, id:"3gixnmepHSsyAuho34rprN"},
-    {pos:8, prev:8, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From \"O.M: Operation Mole\")", days:36, id:"2eYuxYcxVcKcVIJFNfbfgU"},
-    {pos:9, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:388, id:"5MCbGWnNLLjoHpbDO3BOgi"},
-    {pos:10, prev:11, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:31, id:"0iAV4HUaAXBZ4U1EBNVM94"},
-    {pos:11, prev:10, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:96, id:"5vTJrmnmJMAvFjrUpUWxyy"},
-    {pos:12, prev:12, artist:"ARJN ft. KDS, FIFTY4, Shreya Ghoshal", title:"KALYANI (Remix)", days:180, id:"2y8mkajKikV5S1PRCMQ5WL"},
-    {pos:13, prev:14, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:128, id:"6jJHYbJReFfR2ieGzRP5bq"},
-    {pos:14, prev:16, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:251, id:"0wHYuCTWPntEgWiUVED4wB"},
-    {pos:15, prev:13, artist:"Sachin Gupta ft. Atif Aslam, Shreya Ghoshal, Sameer Anjaan", title:"Tere Liye", days:8, id:"0fCQRUbk8LIQTdQYGNtGyv"},
-    {pos:16, prev:15, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:31, id:"2JRQKYef8GeElIqRgxUhQQ"},
-    {pos:17, prev:17, artist:"Banjaare", title:"Bairan", days:307, id:"0RsH8g8DxdYZgdGcod5I36"},
-    {pos:18, prev:20, artist:"Praagya ft. JVSTSAYIN", title:"Zeher", days:18, id:"5RllatX32881vD4af0SgUl"},
-    {pos:19, prev:18, artist:"Vishal Mishra ft. Hansika Pareek, Raj Shekhar", title:"Tum Ho Toh (From \"Saiyaara\")", days:529, id:"6G8vN5EUtcDxOXOXadF6kp"},
-    {pos:20, prev:24, artist:"Kushagra ft. Bharath", title:"Finding Her", days:665, id:"5ThyDv6aRVU8AH4vXQNldF"}
+    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:107, id:"0tW2gwaRzFQQrgr2UCO56G"},
+    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:37, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
+    {pos:3, prev:3, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:62, id:"3ZhV3K4tmdYofyLKPS5KqF"},
+    {pos:4, prev:6, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From \"O.M: Operation Mole\")", days:37, id:"0cTtcAijZMezfKNEAM2Wr6"},
+    {pos:5, prev:4, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:493, id:"1bMkimTb47umgNP6xCi4A1"},
+    {pos:6, prev:5, artist:"Banjaare ft. Roni", title:"Barsaat", days:154, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
+    {pos:7, prev:7, artist:"Navjot Ahuja", title:"Khat", days:349, id:"3gixnmepHSsyAuho34rprN"},
+    {pos:8, prev:8, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From \"O.M: Operation Mole\")", days:37, id:"2eYuxYcxVcKcVIJFNfbfgU"},
+    {pos:9, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:389, id:"5MCbGWnNLLjoHpbDO3BOgi"},
+    {pos:10, prev:11, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:97, id:"5vTJrmnmJMAvFjrUpUWxyy"},
+    {pos:11, prev:10, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:32, id:"0iAV4HUaAXBZ4U1EBNVM94"},
+    {pos:13, prev:13, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:129, id:"6jJHYbJReFfR2ieGzRP5bq"},
+    {pos:14, prev:12, artist:"ARJN ft. KDS, FIFTY4, Shreya Ghoshal", title:"KALYANI (Remix)", days:181, id:"2y8mkajKikV5S1PRCMQ5WL"},
+    {pos:15, prev:14, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:252, id:"0wHYuCTWPntEgWiUVED4wB"},
+    {pos:17, prev:21, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1919, id:"0rk2X5TAhraBC5aCIXK2Rq"},
+    {pos:18, prev:16, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:32, id:"2JRQKYef8GeElIqRgxUhQQ"},
+    {pos:19, prev:17, artist:"Banjaare", title:"Bairan", days:308, id:"0RsH8g8DxdYZgdGcod5I36"},
+    {pos:21, prev:24, artist:"Saurav Srisan ft. Tanisha Gnanavel", title:"Rathinamo (Female Version)", days:107, id:"5DM9FesTYD1piLenjk4WBL"},
+    {pos:22, prev:20, artist:"Kushagra ft. Bharath", title:"Finding Her", days:666, id:"5ThyDv6aRVU8AH4vXQNldF"},
+    {pos:23, prev:23, artist:"Mithoon ft. Arijit Singh, Sunidhi Chauhan", title:"Darkhaast", days:397, id:"1awtp7rf6ajhGY9BgzCHeZ"}
   ],
   indiaOfficialCharts: [
     {name:"Top 50 - India", desc:"Spotify's official algorithmic top songs chart for India, updated daily", url:"https://open.spotify.com/playlist/37i9dQZEVXbLZ52XmnySJg"},
@@ -130,6 +130,13 @@ const DATA = {
     {name:"Fresh Finds India", desc:"Discovery playlist for independent and emerging Indian artists", url:"https://open.spotify.com/playlist/37i9dQZF1DXaRf94BiB7fV"}
   ],
   news: [
+    {
+      date: "Dec 31, 2026",
+      title: "Diljit Dosanjh closes out 2026 Aura India Tour with a Ludhiana homecoming show",
+      source: "Khaleej Times",
+      url: "https://www.khaleejtimes.com/entertainment/diljit-dosanjh-nye-concert-abu-dhabi-postponed-ludhiana-show",
+      summary: "Diljit Dosanjh pushed his Abu Dhabi New Year's Eve date to November 2027 and instead ended his 2026 Aura India Tour with a New Year's Eve concert in his hometown Ludhiana on Dec 31, the same venue where he closed out his previous tour in 2024."
+    },
     {
       date: "Dec 27, 2026",
       title: "Sayli Kamble Patil and Ashish Kulkarni win 'Indian Idol Legends Return'",
@@ -170,9 +177,9 @@ const DATA = {
     {
       name: "Malvika",
       spotifyId: "0amamV04S1qWI3XHMh9qpl",
-      listeners: "16.8K",
+      listeners: "16.2K",
       latestRelease: "December, Baby (Album, Dec 10, 2026)",
-      topTrack: "Off Record (16,325 streams as of Dec 28, 2026; top-ranked track on her Spotify profile)",
+      topTrack: "Off Record (16,703 streams as of Jan 1, 2027; top-ranked track on her Spotify profile)",
       upcoming: null,
       playlists: [
         {name:"emotional pop for the quiet girls", url:"https://open.spotify.com/playlist/1BzBTbjWdwI6HSr0gzh0DJ"},
@@ -187,9 +194,9 @@ const DATA = {
     {
       name: "Shalmali Kholgade",
       spotifyId: "6uskWv5K2FA0YOAYr7JOUz",
-      listeners: "10.0M",
+      listeners: "10.2M",
       latestRelease: "Hold (Single, Nov 13, 2026)",
-      topTrack: "Lat Lag Gayee (210.1M streams as of Dec 28, 2026)",
+      topTrack: "Lat Lag Gayee (210.7M streams as of Jan 1, 2027)",
       upcoming: null,
       playlists: [
         {name:"Shalmalindie (her own playlist)", url:"https://open.spotify.com/playlist/7BvoCzsnseJ2nplakzovoR"},
@@ -204,9 +211,9 @@ const DATA = {
     {
       name: "Abhijit Vaghani",
       spotifyId: "70voqWnL1gpuxodufMgBt4",
-      listeners: "6.7M",
+      listeners: "6.9M",
       latestRelease: "Duniyaa Remix (Single, Jul 31, 2026)",
-      topTrack: "Duniyaa, From Luka Chuppi (464.6M streams as of Dec 28, 2026)",
+      topTrack: "Duniyaa, From Luka Chuppi (465.2M streams as of Jan 1, 2027)",
       upcoming: null,
       playlists: [
         {name:"AV list (his own playlist)", url:"https://open.spotify.com/playlist/6qyB0mhNxQLpo2E9cTUhZH"},
@@ -218,9 +225,9 @@ const DATA = {
     {
       name: "Manasi Ghosh",
       spotifyId: "1IFeFnEdb38sSk5CY4iRFU",
-      listeners: "4.0K",
+      listeners: "4.2K",
       latestRelease: "Alga Pirit (Single, Dec 12, 2026)",
-      topTrack: "Rehne Do (1,846 streams as of Dec 28, 2026; top-ranked track on her Spotify profile)",
+      topTrack: "Rehne Do (2,250 streams as of Jan 1, 2027; top-ranked track on her Spotify profile)",
       upcoming: null,
       playlists: [],
       news: []
@@ -228,9 +235,9 @@ const DATA = {
     {
       name: "Bombay Bandook",
       spotifyId: "3VkYRrfqoEIhBfcHTvdYGs",
-      listeners: "45.4K",
+      listeners: "45.1K",
       latestRelease: "Des (Single, Nov 28, 2025)",
-      topTrack: "Yaman (677,049 streams as of Dec 28, 2026; top-ranked track on their Spotify profile)",
+      topTrack: "Yaman (684,409 streams as of Jan 1, 2027; top-ranked track on their Spotify profile)",
       upcoming: null,
       playlists: [],
       news: []
