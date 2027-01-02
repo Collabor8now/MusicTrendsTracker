@@ -81,42 +81,42 @@
 
 <script>
 const DATA = {
-  chartDate: "2026-12-30", // the date the source prints on the charts, not the day of the refresh
-  newsAsOf: "2027-01-01", // the day of the refresh
+  chartDate: "2026-12-31", // the date the source prints on the charts, not the day of the refresh
+  newsAsOf: "2027-01-02", // the day of the refresh
   artistsAsOf: "2027-01-01", // the day the artist stats were last actually read
   global: [
-    {pos:1, prev:1, artist:"Ashe", title:"Stop The Wedding!", days:114, id:"7MOO89Qv9AV7VZkt5mcqA8"},
-    {pos:2, prev:3, artist:"KAROL G ft. Judeline, rusowsky", title:"BbY WOW", days:141, id:"3h5T5JypYU7huFiVYhv1dr"},
-    {pos:3, prev:2, artist:"SIENNA SPIRO", title:"The End Of The World", days:23, id:"5TD9DWILo3k2FG7GmxyXML"},
-    {pos:4, prev:4, artist:"Olivia Rodrigo", title:"the cure", days:223, id:"55pBIZO1cqoldeqpp5WR7H"},
-    {pos:5, prev:5, artist:"Tate McRae", title:"Housewife", days:76, id:"2sFepQNyl1WjpROruP8bJ0"},
-    {pos:6, prev:7, artist:"Jamie Miller", title:"Babydoll", days:88, id:"1o9mAOmNm3wT2NdyGV1Ard"},
-    {pos:7, prev:6, artist:"Justice ft. Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard", title:"Flower In A Hurricane", days:62, id:"4HCOHRCSQelz2GPX8iTamO"},
-    {pos:8, prev:8, artist:"sombr", title:"back to friends", days:653, id:"7qjZnBKE73H4Oxkopwulqe"},
-    {pos:9, prev:9, artist:"ADÉLA", title:"Ain't In LA", days:155, id:"6U9VpmP3dEinuezxCJ2Zg9"},
-    {pos:10, prev:11, artist:"Justin Bieber ft. Nicki Minaj", title:"Beauty And A Beat", days:307, id:"6QFCMUUq1T2Vf5sFUXcuQ7"}
+    {pos:1, prev:1, artist:"Ashe", title:"Stop The Wedding!", days:115, id:"7MOO89Qv9AV7VZkt5mcqA8"},
+    {pos:2, prev:2, artist:"KAROL G ft. Judeline, rusowsky", title:"BbY WOW", days:142, id:"3h5T5JypYU7huFiVYhv1dr"},
+    {pos:3, prev:5, artist:"Tate McRae", title:"Housewife", days:77, id:"2sFepQNyl1WjpROruP8bJ0"},
+    {pos:4, prev:10, artist:"Justin Bieber ft. Nicki Minaj", title:"Beauty And A Beat", days:308, id:"6QFCMUUq1T2Vf5sFUXcuQ7"},
+    {pos:5, prev:6, artist:"Jamie Miller", title:"Babydoll", days:89, id:"1o9mAOmNm3wT2NdyGV1Ard"},
+    {pos:6, prev:11, artist:"DG e Batidão Stronda ft. Mc Livinho, Mc Lele JP, MC Jvila, DLIMA7, Davi Motta, Iguzin, Mc Davi, Mc Don Juan, Gaab, MC Dricka, MC Mari", title:"Resenha 011", days:31, id:"5pgi3SjJBTZWKBZ7wj0ZCc"},
+    {pos:7, prev:3, artist:"SIENNA SPIRO", title:"The End Of The World", days:24, id:"5TD9DWILo3k2FG7GmxyXML"},
+    {pos:8, prev:9, artist:"ADÉLA", title:"Ain't In LA", days:156, id:"6U9VpmP3dEinuezxCJ2Zg9"},
+    {pos:9, prev:39, artist:"Michael Jackson", title:"Billie Jean", days:648, id:"7J1uxwnxfQLu4APicE5Rnj"},
+    {pos:10, prev:13, artist:"ADÉLA", title:"Nicole Kidman", days:119, id:"70cHKK8bHAfJrOGVnfRG9J"}
   ],
   indiaTop: [
-    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:107, id:"0tW2gwaRzFQQrgr2UCO56G"},
-    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:37, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
-    {pos:3, prev:3, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:62, id:"3ZhV3K4tmdYofyLKPS5KqF"},
-    {pos:4, prev:6, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From \"O.M: Operation Mole\")", days:37, id:"0cTtcAijZMezfKNEAM2Wr6"},
-    {pos:5, prev:4, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:493, id:"1bMkimTb47umgNP6xCi4A1"},
-    {pos:6, prev:5, artist:"Banjaare ft. Roni", title:"Barsaat", days:154, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
-    {pos:7, prev:7, artist:"Navjot Ahuja", title:"Khat", days:349, id:"3gixnmepHSsyAuho34rprN"},
-    {pos:8, prev:8, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From \"O.M: Operation Mole\")", days:37, id:"2eYuxYcxVcKcVIJFNfbfgU"},
-    {pos:9, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:389, id:"5MCbGWnNLLjoHpbDO3BOgi"},
-    {pos:10, prev:11, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:97, id:"5vTJrmnmJMAvFjrUpUWxyy"},
-    {pos:11, prev:10, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:32, id:"0iAV4HUaAXBZ4U1EBNVM94"},
-    {pos:13, prev:13, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:129, id:"6jJHYbJReFfR2ieGzRP5bq"},
-    {pos:14, prev:12, artist:"ARJN ft. KDS, FIFTY4, Shreya Ghoshal", title:"KALYANI (Remix)", days:181, id:"2y8mkajKikV5S1PRCMQ5WL"},
-    {pos:15, prev:14, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:252, id:"0wHYuCTWPntEgWiUVED4wB"},
-    {pos:17, prev:21, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1919, id:"0rk2X5TAhraBC5aCIXK2Rq"},
-    {pos:18, prev:16, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:32, id:"2JRQKYef8GeElIqRgxUhQQ"},
-    {pos:19, prev:17, artist:"Banjaare", title:"Bairan", days:308, id:"0RsH8g8DxdYZgdGcod5I36"},
-    {pos:21, prev:24, artist:"Saurav Srisan ft. Tanisha Gnanavel", title:"Rathinamo (Female Version)", days:107, id:"5DM9FesTYD1piLenjk4WBL"},
-    {pos:22, prev:20, artist:"Kushagra ft. Bharath", title:"Finding Her", days:666, id:"5ThyDv6aRVU8AH4vXQNldF"},
-    {pos:23, prev:23, artist:"Mithoon ft. Arijit Singh, Sunidhi Chauhan", title:"Darkhaast", days:397, id:"1awtp7rf6ajhGY9BgzCHeZ"}
+    {pos:1, prev:1, artist:"Hamza Malik ft. Zain Zohaib", title:"Alfaaz", days:108, id:"0tW2gwaRzFQQrgr2UCO56G"},
+    {pos:2, prev:2, artist:"Paal Dabba", title:"Aeroplane", days:38, id:"2iM6Pzrx6xBVZxz14zwXpZ"},
+    {pos:3, prev:3, artist:"Rito Riba ft. Siddhant Kaushal", title:"Dilruba Dilnasheen", days:63, id:"3ZhV3K4tmdYofyLKPS5KqF"},
+    {pos:4, prev:4, artist:"Sai Abhyankkar ft. Tippu, Arun Srinivasan", title:"Veezha Veera (From \"O.M: Operation Mole\")", days:38, id:"0cTtcAijZMezfKNEAM2Wr6"},
+    {pos:5, prev:8, artist:"Sai Abhyankkar ft. Thamizh Aadhavan", title:"FA FA FA (From \"O.M: Operation Mole\")", days:38, id:"2eYuxYcxVcKcVIJFNfbfgU"},
+    {pos:6, prev:10, artist:"Karan Aujla ft. Mxrci", title:"Ashke", days:98, id:"5vTJrmnmJMAvFjrUpUWxyy"},
+    {pos:7, prev:12, artist:"Sachin Gupta ft. Atif Aslam, Shreya Ghoshal, Sameer Anjaan", title:"Tere Liye", days:10, id:"0fCQRUbk8LIQTdQYGNtGyv"},
+    {pos:8, prev:5, artist:"Anuv Jain", title:"Arz Kiya Hai | Coke Studio Bharat", days:494, id:"1bMkimTb47umgNP6xCi4A1"},
+    {pos:9, prev:6, artist:"Banjaare ft. Roni", title:"Barsaat", days:155, id:"0DpUQ3mpAGy3bYsEKVy6t5"},
+    {pos:10, prev:7, artist:"Navjot Ahuja", title:"Khat", days:350, id:"3gixnmepHSsyAuho34rprN"},
+    {pos:11, prev:9, artist:"Shashwat Sachdev ft. Arijit Singh, Irshad Kamil, Armaan Khan", title:"Gehra Hua", days:390, id:"5MCbGWnNLLjoHpbDO3BOgi"},
+    {pos:12, prev:13, artist:"Sai Abhyankkar ft. Nargis Teji, Asma Teji, Vivek", title:"Radhimaa", days:130, id:"6jJHYbJReFfR2ieGzRP5bq"},
+    {pos:13, prev:14, artist:"ARJN ft. KDS, FIFTY4, Shreya Ghoshal", title:"KALYANI - Remix", days:182, id:"2y8mkajKikV5S1PRCMQ5WL"},
+    {pos:14, prev:11, artist:"Maan Panu ft. tav", title:"I Met Her Again", days:33, id:"0iAV4HUaAXBZ4U1EBNVM94"},
+    {pos:15, prev:15, artist:"Noor ft. Khan, Madhurxo", title:"Aarzu", days:253, id:"0wHYuCTWPntEgWiUVED4wB"},
+    {pos:16, prev:17, artist:"Jawad Ahmad ft. Shaarib Toshi, Arijit Singh, Shreya Ghoshal", title:"Samjhawan", days:1920, id:"0rk2X5TAhraBC5aCIXK2Rq"},
+    {pos:17, prev:18, artist:"Bintu Pabra ft. Manisha Sharma, Pranjal Dahiya", title:"Kya Baat Hai", days:33, id:"2JRQKYef8GeElIqRgxUhQQ"},
+    {pos:18, prev:19, artist:"Banjaare", title:"Bairan", days:309, id:"0RsH8g8DxdYZgdGcod5I36"},
+    {pos:19, prev:21, artist:"Saurav Srisan ft. Tanisha Gnanavel", title:"Rathinamo - Female Version", days:108, id:"5DM9FesTYD1piLenjk4WBL"},
+    {pos:20, prev:20, artist:"Sachin-Jigar ft. Arijit Singh, Ed Sheeran, Madhubanti Bagchi, Kumaar", title:"Tu Mil Jaaye", days:10, id:"6XqysQMUkJTj5s6f9ilTwt"}
   ],
   indiaOfficialCharts: [
     {name:"Top 50 - India", desc:"Spotify's official algorithmic top songs chart for India, updated daily", url:"https://open.spotify.com/playlist/37i9dQZEVXbLZ52XmnySJg"},
@@ -131,6 +131,13 @@ const DATA = {
   ],
   news: [
     {
+      date: "Jan 2, 2027",
+      title: "Indian Idol Season 17 premieres, reuniting Shreya Ghoshal and Himesh Reshammiya as judges",
+      source: "Republic World / MediaNews4u",
+      url: "https://www.republicworld.com/entertainment/television/indian-idol-17-marks-the-return-of-shreya-ghoshal-himesh-reshammiya-as-judges-show-to-premiere-on-january-2-2026-12-22-143883",
+      summary: "Sony Entertainment Television and Sony LIV launch the regular new season of India's flagship singing show today, themed around the Mohammed Rafi, Lata Mangeshkar and Kishore Kumar era, with Shreya Ghoshal and Himesh Reshammiya back on the panel and a third judge not yet confirmed."
+    },
+    {
       date: "Dec 31, 2026",
       title: "Diljit Dosanjh closes out 2026 Aura India Tour with a Ludhiana homecoming show",
       source: "Khaleej Times",
@@ -138,11 +145,18 @@ const DATA = {
       summary: "Diljit Dosanjh pushed his Abu Dhabi New Year's Eve date to November 2027 and instead ended his 2026 Aura India Tour with a New Year's Eve concert in his hometown Ludhiana on Dec 31, the same venue where he closed out his previous tour in 2024."
     },
     {
+      date: "Dec 30, 2026",
+      title: "DD India recaps a record year for India's live concert business, notes Khalid's cancelled debut tour",
+      source: "DD India",
+      url: "https://ddindia.co.in/?p=150662",
+      summary: "A year-end report says India's live music industry had a standout 2026, with international acts including Fred again.. playing debut shows and large-scale festivals drawing bigger crowds, but also flags that singer Khalid scrapped his planned three-city India debut tour in December, citing health reasons."
+    },
+    {
       date: "Dec 27, 2026",
       title: "Sayli Kamble Patil and Ashish Kulkarni win 'Indian Idol Legends Return'",
       source: "India Forums / Telly Tashan",
       url: "https://www.indiaforums.com/article/sayli-kamble-patil-and-ashish-kulkarni-lift-indian-idol-legends-return-trophy-indian-idol-17-gets-pr_237508",
-      summary: "The duo of returning Indian Idol alumni won Sony's spin-off season, which brought back past contestants paired up as 12 competing duos, after a two-day finale on Dec 26-27. The win comes just ahead of the flagship franchise's next regular season, Indian Idol 17, which Sony has set to premiere Jan 2, 2027."
+      summary: "The duo of returning Indian Idol alumni won Sony's spin-off season, which brought back past contestants paired up as 12 competing duos, after a two-day finale on Dec 26-27. The win comes just ahead of the flagship franchise's next regular season, Indian Idol 17, which Sony premiered on Jan 2, 2027."
     },
     {
       date: "Dec 27, 2026",
@@ -157,20 +171,6 @@ const DATA = {
       source: "Devdiscourse / Social News XYZ",
       url: "https://www.devdiscourse.com/article/entertainment/4025244-singer-shreya-ghoshal-brings-her-the-unstoppable-tour-to-hometown-kolkata-on-dec-26",
       summary: "Ghoshal's 14-city 'Unstoppable India Tour', organized by BAE, played her home city at Aquatica Ground on Dec 26, a show expected to draw over 20,000 fans. The India leg runs into 2027, with the next confirmed date not until late February in Ahmedabad."
-    },
-    {
-      date: "Dec 25, 2026",
-      title: "Bombay High Court grants IPRS interim relief over resort's unlicensed festive music",
-      source: "MediaNews4u",
-      url: "https://www.medianews4u.com/bombay-hc-grants-interim-relief-to-iprs-in-copyright-infringement-case-against-fortune-select-forest-hill/",
-      summary: "The court sided with the Indian Performing Right Society against Fortune Select Forest Hill, a resort that had been advertising Christmas and New Year packages with live music and DJ sets without a public performance licence, in an order dated Dec 23. It is the latest in a run of Indian court rulings backing IPRS's royalty claims against hotels and venues that play copyrighted music without clearing the rights."
-    },
-    {
-      date: "Dec 25, 2026",
-      title: "Dhurandhar tracks and heartbreak anthems dominated India's Instagram Reels in 2026",
-      source: "Telangana Today / IANS",
-      url: "https://telanganatoday.com/bollywood-dhurandhar-tracks-romantic-numbers-dominate-instagram-reels-in-2026",
-      summary: "A year-end roundup found that songs from the Dhurandhar franchise, alongside Anuv Jain's 'Arz Kiya Hai' and Banjaare's 'Bairan', were among the most-used tracks on Instagram Reels in India this year for dance, romance and heartbreak posts. The report also flagged a late-year resurgence for the 2024 track 'Sheesha', which picked up a new music video this month."
     }
   ],
   artists: [
@@ -244,6 +244,7 @@ const DATA = {
     }
   ]
 };
+
 
 let activeTab = 'global';
 
